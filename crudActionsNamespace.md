@@ -1,3 +1,5 @@
+[Source](https://github.com/store2be/redux-belt/blob/master/src/crud.js)
+
 ## Removing reducer boilerplate for common CRUD functionality
 
 The export `crudActionsNamespace` is simply a wrapper around `actionsNamespace` with useful defaults for CRUD functionality.
