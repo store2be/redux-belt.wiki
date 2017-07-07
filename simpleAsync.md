@@ -1,3 +1,5 @@
+[Source](https://github.com/store2be/redux-belt/blob/master/src/simple-async.js)
+
 **Warning:** The `simpleAsync` feature is currently under consideration and we expect heavy (breaking) API changes.
 
 ## Side-effects with redux-saga
