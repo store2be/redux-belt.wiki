@@ -1,3 +1,5 @@
+## Removing reducer boilerplate for common CRUD functionality
+
 The export `crudActionsNamespace` is simply a wrapper around `actionsNamespace` with useful defaults for CRUD functionality.
 
 Here's an **example** of basic CRUD logic for a blog and how it would work using `crudActionsNamespace`:
