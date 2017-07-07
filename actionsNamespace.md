@@ -1,3 +1,5 @@
+[Source](https://github.com/store2be/redux-belt/blob/master/src/actions-namespace.js)
+
 ## Generating action creators and action types
 
 Redux actions creators should be doomed to staying dumb from the moment of their inception. The goal of a Redux action is to notify the app of an intention to mutate the data. From the [Redux docs](http://redux.js.org/docs/recipes/ReducingBoilerplate.html#actions):
