@@ -1,3 +1,5 @@
+**Warning:** The `simpleAsync` feature is currently under consideration and we expect heavy (breaking) API changes.
+
 ## Side-effects with redux-saga
 
 Using the `redux-belt` generated actions, you can write sagas that make use of the `meta` object:
@@ -40,8 +42,6 @@ function* booksSaga() {
  * { id: 1, title: 'The Stranger', author: 'Albert Camus' }
  */
 ```
-
-**Warning:** The `simpleAsync` feature is currently under consideration and we expect heavy (breaking) API changes.
 
 In a more complicated scenario, a saga could call yet another set of actions on success. You can do this with `simpleAsync` by providing a function to the `afterSuccess` key. The function provided to `afterSuccess` will be called with two arguments: the **original payload** passed to the action and the **response from the effect**. You can choose to pass whichever you want, in this case we're passing the response:
 
