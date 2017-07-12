@@ -1,5 +1,13 @@
 There are [a lot of other libraries out there](https://github.com/markerikson/redux-ecosystem-links/blob/master/action-reducer-generators.md) for achieving a similar goal than redux-belt does. On this page we elaborate a little bit about what we do different and why.
 
+## Actions
+
+* We offer the possibility of namespacing actions as a way to reduce boilerplate.
+
+## Reducers
+
 * We wanted to create a very minimal abstraction of reducers. So we don't have something like `createReducer` that looks very different from original redux.
+
+## redux-saga
 
 * We encourage the use of [redux-saga](https://github.com/redux-saga/redux-saga/) and patterns that compose well with it.
