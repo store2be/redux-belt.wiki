@@ -4,7 +4,7 @@ There are [a lot of other libraries out there](https://github.com/markerikson/re
 
 * We offer the possibility of namespacing actions as a way to reduce boilerplate.
 
-* Our actions reflect network operations, that take time to complete and have a potential for failure. An action starts, runs and eventually succeeds or fails, hence the `_SUCCESS` and `_FAILURE` action types.
+* Our actions reflect network operations, which take time to complete and have a potential for failure. An action starts, runs and eventually succeeds or fails, hence the `_SUCCESS` and `_FAILURE` action types.
 
 ## Reducers
 
