@@ -15,6 +15,8 @@ https://github.com/pauldijou/redux-act
 
 # reduxsauce
 
+https://github.com/skellock/reduxsauce
+
 ## What we like
 
 ## What we don't like
