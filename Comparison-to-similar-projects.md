@@ -2,4 +2,4 @@ There are [a lot of other libraries out there](https://github.com/markerikson/re
 
 * We wanted to create a very minimal abstraction of reducers. So we don't have something like `createReducer` that looks very different from original redux.
 
-* We encourage the use of [redux-saga)(https://github.com/redux-saga/redux-saga/) and patterns that compose well with it.
+* We encourage the use of [redux-saga](https://github.com/redux-saga/redux-saga/) and patterns that compose well with it.
