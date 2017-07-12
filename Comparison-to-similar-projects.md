@@ -4,6 +4,8 @@ There are [a lot of other libraries out there](https://github.com/markerikson/re
 
 * We offer the possibility of namespacing actions as a way to reduce boilerplate.
 
+* Our actions reflect network operations, that take time to complete and have a potential for failure. An action starts, runs and eventually succeeds or fails, hence the `_SUCCESS` and `_FAILURE` action types.
+
 ## Reducers
 
 * We wanted to create a very minimal abstraction of reducers. So we don't have something like `createReducer` that looks very different from original redux.
