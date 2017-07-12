@@ -8,6 +8,8 @@ There are [a lot of other libraries out there](https://github.com/markerikson/re
 
 * We wanted to create a very minimal abstraction of reducers. So we don't have something like `createReducer` that looks very different from original redux.
 
+* For CRUD operations, we provide a reducer that composes with your existing reducers, and patterns that go with it, so you can realize most common operations without boilerplate and adjust it to your needs.
+
 ## redux-saga
 
 * We encourage the use of [redux-saga](https://github.com/redux-saga/redux-saga/) and patterns that compose well with it.
