@@ -1,6 +1,9 @@
+# Wiki
+
 * [Home](https://github.com/store2be/redux-belt/wiki)
 * [Comparison to similar projects
 ](https://github.com/store2be/redux-belt/wiki/Comparison-to-similar-projects)
+
 
 # Methods
 
