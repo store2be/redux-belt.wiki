@@ -17,6 +17,7 @@ https://github.com/pauldijou/redux-act
 
 ## What we like
 
-## What we don't like
+## What we don't like
 
 * The idea of mapping actions to specific reducers is premature optimization and precludes a lot of perfectly valid patterns.
+* `resetReducer` on a classical reducer with a switch is just `default: return myReducer()`
