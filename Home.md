@@ -5,3 +5,4 @@ This library provides several highly opinionated helpers which ought to be usefu
 - [actionsNamespace](https://github.com/store2be/redux-belt/wiki/actionsNamespace): generates action creators and action types.
 - [crudActionsNamespace](https://github.com/store2be/redux-belt/wiki/crudActionsNamespace): removes reducer boilerplate for common CRUD functionality.
 - [simpleAsync](https://github.com/store2be/redux-belt/wiki/simpleAsync): side-effects with redux-saga.
+- [utils](https://github.com/store2be/redux-belt/wiki/utils): utilities like `strict` to catch undefined action types in development
