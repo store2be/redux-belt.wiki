@@ -15,9 +15,9 @@ You can use it in your application's code to create CRUD reducers that properly 
 
 ```json
 {
-  data: [{ id: 0, title: 'The Stranger' }, { id: 1, title: 'The Plague' }, { id: 2, title: 'The Myth of Sisyphus' }],
-  errors: [],
-  meta_data: { page: 1, total_pages: 1 },
+  "data": [{ "id": 0, "title": "The Stranger" }, { "id": 1, "title": "The Plague" }],
+  "errors": [],
+  "meta_data": { "page": 1, "total_pages": 1 },
 }
 ```
 
