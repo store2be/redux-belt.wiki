@@ -7,4 +7,4 @@ This library provides several highly opinionated helpers which ought to be usefu
 - [utils](https://github.com/store2be/redux-belt/wiki/utils): utilities like `strict` to catch undefined action types in development
 - [crudActionsNamespace](https://github.com/store2be/redux-belt/wiki/crudActionsNamespace): removes reducer boilerplate for common CRUD functionality.
 - [crudReducer](https://github.com/store2be/redux-belt/wiki/crudReducer): a sane default reducer to help you build CRUD applications.
-- [configureCrudReducer](https://github.com/store2be/redux-belt/wiki/configureCrudReducer): make `crudReducer` play nice with your back-end API.
+- [configureCrudReducer](https://github.com/store2be/redux-belt/wiki/configureCrudReducer): make your own `crudReducer` that plays nice with your back-end API.
