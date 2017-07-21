@@ -2,14 +2,14 @@
 
 ## Removing reducer boilerplate for common CRUD functionality
 
-The export `crudActionsNamespace` is simply a wrapper around `actionsNamespace` with useful defaults for CRUD functionality.
+The export `actionsIncludingCrud` is simply a wrapper around `actionsNamespace` with useful defaults for CRUD functionality.
 
 Here's an **example** of basic CRUD logic for a blog and how it would work using `crudActionsNamespace`:
 
 ```javascript
 import { crudState, crudReducer } from 'redux-belt'
 
-const actions = crudActionsNamespace('blogpost')
+const actions = actionsIncludingCrud('blogpost')
 const reducer = (state = crudState, action = {}) => crudReducer(state, action, actions)
 
 export { actions, reducer }
