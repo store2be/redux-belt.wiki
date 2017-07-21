@@ -1,4 +1,4 @@
-[Source](https://github.com/store2be/redux-belt/blob/master/src/actions-namespace.js)
+[Source](https://github.com/store2be/redux-belt/blob/master/src/actions.js)
 
 ## Generating action creators and action types
 
@@ -6,13 +6,13 @@ Redux actions creators should be doomed to staying dumb from the moment of their
 
 > Actions are plain objects describing what happened in the app, and serve as the sole way to describe an intention to mutate the data.
 
-To apply this statement's meaning to its fullest, `redux-belt` provides a function called `actionsNamespace`. Typically, in anything bigger than a mid-sized application, developers use a file in each namespace for defining action types, and another for the action creators themselves. This helps with namespacing and introduces a lot of clarity in the code. Another thing it introduces is a *huge amount of boilerplate* which we could diminish to its smallest possible form. Here's an example using `actionsNamespace`:
+To apply this statement's meaning to its fullest, `redux-belt` provides a function called `actionsNamespace`. Typically, in anything bigger than a mid-sized application, developers use a file in each namespace for defining action types, and another for the action creators themselves. This helps with namespacing and introduces a lot of clarity in the code. Another thing it introduces is a *huge amount of boilerplate* which we could diminish to its smallest possible form. Here's an example using `actions`:
 
 In `actions.js`
 ```javascript
-import { actionsNamespace } from 'redux-belt'
+import * as belt from 'redux-belt'
 
-export const actions = actionsNamespace('books', ['ADD_BOOK', 'UPDATE_BOOK'])
+export const actions = belt.actions('books', ['ADD_BOOK', 'UPDATE_BOOK'])
 ```
 
 The `actions` export is flat and contains both the action types as strings and the action creator functions accessible by their camel-case keys. It looks like this:
