@@ -62,7 +62,7 @@ We've found these keys will satisfy almost all needs a basic CRUD application ha
 Understanding the default functionality is trivial with `crudState` in mind, and can be achieved by simply [reading its tests](https://github.com/store2be/redux-belt/blob/master/src/crud.test.js). Here's a summary assuming we've created our actions like this:
 
 ```javascript
-const booksActions = crudActionsNamespace('books')
+const booksActions = actionsIncludingCrud('books')
 ```
 
 - Dispatching `booksActions.create({ /* Some info about the book */ })` will set `loading.create` to `true`. Implement the network request and use [simpleAsync](https://github.com/store2be/redux-belt/wiki/simpleAsync) to call your API. `simpleAsync` will dispatch an action with type `CREATE_SUCCESS` or `CREATE_FAILURE` and your one-line reducer will clear the loading state for `create` and populate `single` with the new book, or `errors` with the errors.
