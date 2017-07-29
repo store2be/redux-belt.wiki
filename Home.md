@@ -8,3 +8,6 @@ This library provides several highly opinionated helpers which ought to be usefu
 - [crudReducer](https://github.com/store2be/redux-belt/wiki/crudReducer): a sane default reducer to help you build CRUD applications.
 - [simpleAsync](https://github.com/store2be/redux-belt/wiki/simpleAsync): side-effects with redux-saga.
 - [utils](https://github.com/store2be/redux-belt/wiki/utils): utilities like `strict` to catch undefined action types in development.
+
+
+Our inline documentation [is tested by InchCI](http://inch-ci.org/github/store2be/redux-belt)
